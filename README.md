@@ -2,7 +2,7 @@
 
 [![Build Status](https://travis-ci.com/aquasecurity/cloudsploit.svg?branch=master)](https://travis-ci.com/aquasecurity/cloudsploit)
 
-CloudSploit by Aqua - Cloud Security Scans
+CloudSploit- Cloud Security Scans
 =================
 
 [<img src="docs/console.png">](https://cloud.aquasec.com/signup)
